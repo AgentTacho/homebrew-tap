@@ -1,6 +1,6 @@
 cask "agenttacho" do
-  version "0.13.0"
-  sha256 "b1d23e3cc7dadbe96f3d6ee6d87da2e33b862678210195b493952e78f575d736"
+  version "0.14.0"
+  sha256 "56f005148825694c47bc55df703a407f50b572e0b481acad31eeb789c8a0e9d2"
 
   url "https://github.com/AgentTacho/agenttacho/releases/download/v#{version}/AgentTacho-#{version}.dmg"
   name "AgentTacho"
